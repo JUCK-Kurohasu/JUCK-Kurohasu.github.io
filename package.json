@@ -17,13 +17,13 @@
     "node": ">=22.22.0"
   },
   "dependencies": {
-    "@astrojs/rss": "4.0.19",
-    "@astrojs/sitemap": "3.7.4",
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.7",
     "@fontsource-variable/m-plus-1-code": "5.3.1",
-    "astro": "7.3.8"
+    "astro": "7.4.14"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
+    "@astrojs/check": "0.9.12",
     "figlet": "1.12.0",
     "typescript": "6.0.3"
   }
