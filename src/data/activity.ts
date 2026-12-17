@@ -5,7 +5,7 @@
  * 日付はイベントの開催月（Writeup の投稿日から推定）またはリポジトリの作成日です。新しい順に並べます。
  */
 
-export type ActivityKind = 'author' | 'ctf' | 'workshop' | 'event' | 'release' | 'dev' | 'init';
+export type ActivityKind = 'author' | 'ctf' | 'report' | 'workshop' | 'event' | 'release' | 'dev' | 'init';
 
 export interface Activity {
   /** YYYY-MM-DD / YYYY-MM / YYYY のいずれか */
@@ -15,10 +15,23 @@ export interface Activity {
   url?: string;
 }
 
+const X = 'https://x.com/JUCK_28';
 const GH = 'https://github.com/JUCK-Kurohasu';
 const ZENN = 'https://zenn.dev/juck28/articles';
 
 export const activities: Activity[] = [
+    {
+    date: '2026-11',
+    kind: 'ctf',
+    text: 'NRI SANS NetWars 2026 — 1708pt / 13th',
+    url: `${X}/status/2124115713866768537`,
+  },
+  {
+    date: '2026-11',
+    kind: 'report',
+    text: 'Nmapにおいて欠落しているLuaモジュールを読み込もうとするバグを報告',
+    url: `https://nmap.org/changelog.html#7.992`,
+  },
   {
     date: '2026-10',
     kind: 'ctf',
@@ -28,7 +41,8 @@ export const activities: Activity[] = [
   {
     date: '2026-09',
     kind: 'ctf',
-    text: 'Flare-On 13 — 9pt / 95th（ソロ）',
+    text: 'Flare-On 13 — 9pt / 95th（Kit5un3として参加）',
+    url: `https://flare-on.com/2026.html`,
   },
   {
     date: '2026-08',

@@ -71,7 +71,7 @@ export const profile: Profile = {
   description:
     'JUCK（Kurohasu）のポートフォリオ。東京電機大学の F#er / CTFer。Reversing を中心に CTF の作問・ワークショップ講師・学生コミュニティ運営をしています。',
   university: '東京電機大学',
-  faculty: '情報メディア系の学部',
+  faculty: '情報メディア',
   highSchool: '都立産業高校',
   birthday: '2007-02-28',
   location: 'Tokyo, Japan',
@@ -81,7 +81,7 @@ export const profile: Profile = {
   bio: [
     '東京電機大学で情報メディアを学んでいる F#er / CTFer です。CTF では Reversing を中心に、Forensics・Pwn にも取り組んでいます。',
     'SECCON Beginners CTF 2025 と Full Weak Engineer CTF 2025 で作問し、SECCON Beginners 2026（東京・大阪）ではアセンブリと解析のワークショップを担当しました。',
-    '学生 CTF コミュニティ G1FT3D と東京電機大学学生 CSIRT 委員会の admin をしているほか、ソフトウェア研究部にも所属しています。いちばん好きな言語は F#。Love F#!!!!',
+    '学生 CTF コミュニティ G1FT3D と東京電機大学学生 CSIRT 委員会の admin をしているほか、ソフトウェア研究部にも所属しています。',
   ],
   communities: [
     {
