@@ -1,0 +1,4 @@
+# This repository is built by Astro in .github/workflows/deploy.yml.
+# Keep GitHub's legacy Jekyll builder from trying to process Astro source files.
+exclude:
+  - src
