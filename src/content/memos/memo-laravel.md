@@ -1,7 +1,5 @@
 ---
-# メモのテンプレート（ファイル名が "_" で始まるため公開されません）
-# コピーして例: my-memo.md のような名前で保存してください。
-# ※ CTF の Writeup は Zenn に投稿する方針です。
+
 title: "Laravelあれこれ"
 description: "Laravelの基礎をまとめました"
 date: 2026-12-18
